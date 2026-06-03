@@ -1,0 +1,232 @@
+{
+  "user": {
+    "name": "Urban Gardener",
+    "level": 1,
+    "xp": 0,
+    "unlockedSeeds": [
+      "monstera",
+      "snake_plant",
+      "aloe_vera"
+    ],
+    "scannedPlants": []
+  },
+  "plants": [],
+  "scans": [],
+  "sensorLogs": [
+    {
+      "id": "log_1780469155552_24",
+      "timestamp": "2026-06-02T06:45:55.552Z",
+      "soilMoisture": 64,
+      "ambientLight": 582,
+      "temperature": 21
+    },
+    {
+      "id": "log_1780469155555_23",
+      "timestamp": "2026-06-02T07:45:55.555Z",
+      "soilMoisture": 46,
+      "ambientLight": 788,
+      "temperature": 22
+    },
+    {
+      "id": "log_1780469155555_22",
+      "timestamp": "2026-06-02T08:45:55.555Z",
+      "soilMoisture": 43,
+      "ambientLight": 394,
+      "temperature": 19
+    },
+    {
+      "id": "log_1780469155555_21",
+      "timestamp": "2026-06-02T09:45:55.555Z",
+      "soilMoisture": 45,
+      "ambientLight": 778,
+      "temperature": 27
+    },
+    {
+      "id": "log_1780469155555_20",
+      "timestamp": "2026-06-02T10:45:55.555Z",
+      "soilMoisture": 62,
+      "ambientLight": 226,
+      "temperature": 23
+    },
+    {
+      "id": "log_1780469155555_19",
+      "timestamp": "2026-06-02T11:45:55.555Z",
+      "soilMoisture": 59,
+      "ambientLight": 289,
+      "temperature": 22
+    },
+    {
+      "id": "log_1780469155555_18",
+      "timestamp": "2026-06-02T12:45:55.555Z",
+      "soilMoisture": 67,
+      "ambientLight": 339,
+      "temperature": 24
+    },
+    {
+      "id": "log_1780469155555_17",
+      "timestamp": "2026-06-02T13:45:55.555Z",
+      "soilMoisture": 51,
+      "ambientLight": 315,
+      "temperature": 20
+    },
+    {
+      "id": "log_1780469155555_16",
+      "timestamp": "2026-06-02T14:45:55.555Z",
+      "soilMoisture": 65,
+      "ambientLight": 694,
+      "temperature": 21
+    },
+    {
+      "id": "log_1780469155555_15",
+      "timestamp": "2026-06-02T15:45:55.555Z",
+      "soilMoisture": 52,
+      "ambientLight": 276,
+      "temperature": 25
+    },
+    {
+      "id": "log_1780469155555_14",
+      "timestamp": "2026-06-02T16:45:55.555Z",
+      "soilMoisture": 62,
+      "ambientLight": 604,
+      "temperature": 20
+    },
+    {
+      "id": "log_1780469155555_13",
+      "timestamp": "2026-06-02T17:45:55.555Z",
+      "soilMoisture": 61,
+      "ambientLight": 311,
+      "temperature": 27
+    },
+    {
+      "id": "log_1780469155555_12",
+      "timestamp": "2026-06-02T18:45:55.555Z",
+      "soilMoisture": 53,
+      "ambientLight": 398,
+      "temperature": 19
+    },
+    {
+      "id": "log_1780469155555_11",
+      "timestamp": "2026-06-02T19:45:55.555Z",
+      "soilMoisture": 44,
+      "ambientLight": 494,
+      "temperature": 20
+    },
+    {
+      "id": "log_1780469155555_10",
+      "timestamp": "2026-06-02T20:45:55.555Z",
+      "soilMoisture": 57,
+      "ambientLight": 328,
+      "temperature": 19
+    },
+    {
+      "id": "log_1780469155555_9",
+      "timestamp": "2026-06-02T21:45:55.555Z",
+      "soilMoisture": 48,
+      "ambientLight": 533,
+      "temperature": 26
+    },
+    {
+      "id": "log_1780469155555_8",
+      "timestamp": "2026-06-02T22:45:55.555Z",
+      "soilMoisture": 61,
+      "ambientLight": 729,
+      "temperature": 27
+    },
+    {
+      "id": "log_1780469155555_7",
+      "timestamp": "2026-06-02T23:45:55.555Z",
+      "soilMoisture": 51,
+      "ambientLight": 242,
+      "temperature": 23
+    },
+    {
+      "id": "log_1780469155555_6",
+      "timestamp": "2026-06-03T00:45:55.555Z",
+      "soilMoisture": 66,
+      "ambientLight": 608,
+      "temperature": 25
+    },
+    {
+      "id": "log_1780469155555_5",
+      "timestamp": "2026-06-03T01:45:55.555Z",
+      "soilMoisture": 40,
+      "ambientLight": 636,
+      "temperature": 23
+    },
+    {
+      "id": "log_1780469155555_4",
+      "timestamp": "2026-06-03T02:45:55.555Z",
+      "soilMoisture": 57,
+      "ambientLight": 533,
+      "temperature": 24
+    },
+    {
+      "id": "log_1780469155555_3",
+      "timestamp": "2026-06-03T03:45:55.555Z",
+      "soilMoisture": 47,
+      "ambientLight": 796,
+      "temperature": 23
+    },
+    {
+      "id": "log_1780469155555_2",
+      "timestamp": "2026-06-03T04:45:55.555Z",
+      "soilMoisture": 48,
+      "ambientLight": 686,
+      "temperature": 21
+    },
+    {
+      "id": "log_1780469155555_1",
+      "timestamp": "2026-06-03T05:45:55.555Z",
+      "soilMoisture": 44,
+      "ambientLight": 321,
+      "temperature": 27
+    },
+    {
+      "id": "log_1780469155555_0",
+      "timestamp": "2026-06-03T06:45:55.555Z",
+      "soilMoisture": 40,
+      "ambientLight": 297,
+      "temperature": 22
+    },
+    {
+      "id": "log_1780469159070",
+      "_id": "log_1780469159070",
+      "timestamp": "2026-06-03T06:45:59.070Z",
+      "soilMoisture": 50,
+      "ambientLight": 989,
+      "temperature": 26
+    },
+    {
+      "id": "log_1780469189074",
+      "_id": "log_1780469189074",
+      "timestamp": "2026-06-03T06:46:29.074Z",
+      "soilMoisture": 35,
+      "ambientLight": 992,
+      "temperature": 25
+    },
+    {
+      "id": "log_1780469219086",
+      "_id": "log_1780469219086",
+      "timestamp": "2026-06-03T06:46:59.085Z",
+      "soilMoisture": 53,
+      "ambientLight": 995,
+      "temperature": 26
+    },
+    {
+      "id": "log_1780469249089",
+      "_id": "log_1780469249089",
+      "timestamp": "2026-06-03T06:47:29.089Z",
+      "soilMoisture": 59,
+      "ambientLight": 981,
+      "temperature": 27
+    },
+    {
+      "id": "log_1780469279094",
+      "_id": "log_1780469279094",
+      "timestamp": "2026-06-03T06:47:59.094Z",
+      "soilMoisture": 59,
+      "ambientLight": 959,
+      "temperature": 25
+    }
+  ]
+}
